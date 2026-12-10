@@ -6,3 +6,8 @@
 - Jeux
 - Films
 - Etc.
+
+![Douteux](./img/plat_douteux.jpg)
+![Petit dej](./img/Breakfast_sandwich.jpg)
+![Jambon beurre](./img/jambon_beurre.jpeg)
+![Fromage grillé](./img/Grilled_Cheese_with_hoisin.jpg)
