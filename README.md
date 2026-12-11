@@ -1,8 +1,1 @@
-# formation git : exercice advancé
-
-- Fruits
-- Voitures
-- Sandwich
-- Jeux
-- Films
-- Etc.
+- pate à pizza\n- sauce tomate\n- basilic\n- fromage
